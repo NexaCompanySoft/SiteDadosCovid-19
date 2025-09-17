@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapa</title>
+    <link rel="stylesheet" type="text/css" href="css/styles.css">
+</head>
+<body>
+    
+    <header>
+        <img id="logo" src="img/transparent-logo.png">
+        <h1>Informações sobre Covid-19</h1>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="equipe.html">Equipe de Projeto</a>
+    </nav>
+
+    <div class="container">
+        <h1 class="bordinha">Covid-19 pelo mundo:</h1>
+        <!-- mapa -->
+        <div id="mapaMundo" class="grafico"></div>
+
+        <div class="ladoalado">
+            <div class="esquerda">
+                <h1 class="bordinha" id="CHATICE">Covid-19</h1>
+                <div id="pizza" class="grafico"></div>
+            </div>
+            <div class="direita">
+                <h1 class="bordinha" id="bordao">Covid-19 pelo Brasil</h1>
+                <div class="tabela-container">
+                    <table>
+                        <thead class="tabelaStyle">
+                            <tr>
+                                <th>Sigla</th>
+                                <th class="apagar">Estado</th>
+                                <th>Casos</th>
+                                <th>Mortes</th>
+                                <th>Suspeitos</th>
+                                <th>Descartados</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tabela" class="tabelaStyle"></tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <div class="doLado">
+            <!-- pizza -->
+            <div class="grafico">
+                
+            </div>     
+
+            <!-- tabela -->
+            <div class="tabela">
+                
+                <div class="tabela-container">
+                    <table>
+                        <thead class="tabelaStyle">
+                           
+                            
+                        </thead>
+                        <tbody id="tabela" class="tabelaStyle"></tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>Desenvolvido por: <a href="https://github.com/NexaCompanySoft" target="_blank">Nexa Company's</a> &nbsp; &copy;</p>
+    </footer>
+
+</body>
+<script type="text/javascript" src="https://www.gstatic.com/charts/loader.js"></script>
+<script type="text/javascript" src="js/mundo.js"></script>
+<script type="text/javascript" src="js/pizza.js"></script>
+<script type="text/javascript" src="js/script.js"></script>
+</html>

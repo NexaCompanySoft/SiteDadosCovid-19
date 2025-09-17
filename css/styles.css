@@ -1,0 +1,412 @@
+body {
+    margin: 0px;
+    padding: 0px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    background-image: url(../img/pexels-eva-bronzini-7605490.jpg);
+    background-size: cover;
+    color: white;
+    height: 100vh;
+}
+
+footer {
+    margin-top: auto;
+    font-size: 16px;
+    background-color: #062641;  
+}
+
+footer a {
+    color: turquoise;
+    text-decoration: none;
+}
+footer a:hover {
+    color: red;
+    text-decoration: bold;
+    text-shadow: 1px 1px 2px black;
+}
+
+#logo {
+    width: 200px;
+    height: auto;
+    margin: 5px 10px 0px;
+    display: flex;
+}
+
+header {
+    background-color: #051d32;
+    text-align: center;
+    align-items: center;
+    display: flex;
+
+}
+
+header h1 {
+    font-family: 'BravenRegular.otf';
+    font-size: 30px;
+    margin-left: 350px;
+    
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    padding: 0px;
+    text-shadow: 1px 2px 3px red;
+}
+
+.alinhamento {
+    padding-left: 90px;
+}
+
+nav {
+    padding: 10px 0px 10px 0px;
+    background-color: #062641;
+    margin-bottom: 25px;
+}
+
+nav a {
+    font-size: 18px;
+    padding: 5px 8px;
+    text-decoration: none;
+    color: white;
+    font-family: 'BravenRegular.otf';
+}
+
+nav a:hover {
+    background-color: #212121;
+    color: #f72711;
+    border-radius: 5px;
+    transition: 0.9s;
+}
+
+.doLado {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+#mapaMundo {
+    width: 100%;
+    height: auto;
+    max-width: 800px;
+    margin: 0 auto;
+    margin-bottom: 25px;
+}
+
+#pizza {
+    width: 100%; 
+    max-width: 1000px; 
+    height: 500px; 
+    margin: 0 auto; 
+    
+}
+
+
+
+
+.container {
+    margin-bottom: 25px;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   text-align: center;
+}
+
+
+.bordinha{
+    background: linear-gradient(to bottom, #062641, #154d7d);
+    border-top-right-radius: 20px;
+    border-top-left-radius: 20px;
+    width: 100%;
+    height: auto;
+    max-width: 800px;
+    margin: 0 auto;
+    
+    
+}
+
+#bordao {
+    width: 100%;
+    max-width: 800px; 
+    margin: 0 auto; 
+    text-align: center; 
+}
+
+#CHATICE { 
+    width: 100%;
+    max-width: 800px; 
+    margin: 0 auto; 
+    text-align: center; 
+    font-size:px;
+}
+
+
+
+h1 {
+    font-size: 24px; 
+    text-align: center; 
+    margin: 20px auto;
+}
+
+.grafico {
+    max-width: 100%; 
+    height: auto; 
+    margin: 20px auto; 
+    display: block; 
+}
+
+
+
+
+
+.tabelaStyle {
+    margin: 0 auto;
+    font-size: 18px;
+    background: #161616;
+    text-align: center;
+}
+
+
+.tabela {
+    width: 100%;
+    max-width: 100%; 
+    margin: 0; 
+    border-collapse: collapse; 
+    font-size: 18px;
+    margin-left: 150px;
+}
+
+.tabela-container {
+    width: 100%; 
+    padding: 0; 
+}
+
+table {
+    table-layout: auto; 
+    width: 100%;
+}
+
+
+@font-face {
+    font-family: 'BravenRegular.otf';
+    src: url(../fontes/BravenRegular.otf);
+}
+
+
+/* Sobre */
+
+#quadrado {
+    background: linear-gradient(to bottom, #062641, #154d7d);
+    height: auto;
+    width: 700px;
+    margin: auto;
+    border-radius: 15px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+#quadrado h1 {
+    text-decoration: none;
+    text-shadow: 1px 2px 2px red;
+    margin: 15px;
+    text-align: center;
+    align-items: center;
+}
+
+#quadrado h2 {
+    text-decoration: none;
+    text-shadow: 1px 2px 2px black;
+
+    padding: 5px 50px;
+    text-align: center;
+    align-items: center;
+}
+
+.container2 {
+    display: flex;
+}
+
+
+.podeser {
+    display: flex;
+    flex-direction: column;
+}
+
+#FUNFA {
+    display: flex;
+    flex-direction: column;
+    margin-right: auto;
+}
+
+a {
+    color: turquoise;
+    text-decoration: none;
+}
+
+a:hover {
+    color: rgb(159, 3, 3);
+    text-decoration: bold;
+    text-shadow: 1px 1px 2px black;
+}
+
+/* Estilizando a Equipe de Projetos */
+
+.container3 {
+    display: flex;
+    margin-bottom: 40px;
+    margin-top: 15px;
+}
+
+.tabela, .grafico {
+    width: 45%;
+}
+
+
+.ladoalado { display: flex; width: 100%;}
+
+.esquerda, .direita {
+    width: 50%;
+    padding: 10px;
+}
+
+
+
+/* Responsivo do index */
+@media (max-width: 768px) {
+    header {
+        display: flex;
+        flex-direction: column;
+    }
+
+    header h1 {
+        text-align: center;
+        margin: 0px;
+
+        margin-bottom: 20px;
+        font-size: 25px;
+    }
+
+    .alinhamento {
+        padding-left: 0px;
+    }
+    
+    nav {
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+    }
+
+    nav a {
+        font-size: 25px;
+        margin: 15px 0px;
+        background-color: #051d32;
+        height: auto;
+        padding: 15px 0px;
+        text-align: center;
+    }  
+
+    .container {
+        text-align: center;
+        align-items: center;
+        
+    }
+
+    .ladoalado {
+        flex-direction: column;
+    }
+
+
+    #mapaMundo {
+        width: 100%;
+        height: auto;
+        max-width: 768px;
+        margin: 0 auto;
+        margin-bottom: 25px;
+    }
+
+
+     .doLado {
+    flex-direction: column;
+    align-items: center;
+    }
+
+
+    h1 {
+        font-size: 18px;
+        margin: 15px auto; 
+    }
+
+    #pizza{
+        width: 100%; 
+        max-width: 650px; 
+        height: auto; 
+        margin: 0 auto;
+    }
+
+    .grafico {
+        width: 250px; 
+    }
+
+    .tabela table {
+        font-size: 10px; 
+        margin: 0px auto;   
+    }
+
+    .tabela {
+        font-size: 10px; 
+        margin: 0px auto;
+    }
+
+    .tabela-container{
+        margin: 0px auto;
+        margin-left: 25px;
+        
+    }
+
+    footer {
+        font-size: 20px;
+    }
+
+    .apagar {
+        display: none;
+    }
+
+    /* Responsivo do sobre */ 
+
+    .container2 {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #bordao {
+        width: 340px;
+        margin-left: 25px;
+    }
+
+
+    #quadrado {
+        width: 90%;
+        margin: 15px;
+    }
+
+    #FUNFA {
+        display: flex;
+    }
+
+    .H1 {
+        font-size: 40px;
+    }
+
+    .esquerda {
+        width: 95%;
+    }
+
+
+
+}   
